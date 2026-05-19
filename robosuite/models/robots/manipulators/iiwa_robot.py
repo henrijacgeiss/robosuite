@@ -29,7 +29,7 @@ class IIWA(ManipulatorModel):
 
     @property
     def init_qpos(self):
-        return np.array([0.000, 0.650, 0.000, -1.890, 0.000, 0.600, 0.000])
+        return np.array([0.000, 1.500, 0.000, -1.200, 0.000, 0.300, 0.000])
 
     @property
     def base_xpos_offset(self):
